@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maquetta license</title>
+<meta name="description" content="Maquetta is free for personal use and learning. Paid work needs a license.">
+<meta property="og:title" content="Maquetta license">
+<meta property="og:description" content="Free for personal use and learning. If Maquetta helps you earn money, you need a license.">
+<meta property="og:image" content="https://maquetta.app/icon.png">
+<meta property="og:url" content="https://maquetta.app/license/">
+<meta name="theme-color" content="#121314">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../icon.png">
+<style>
+  /* Та же палитра и вёрстка, что у главной (../index.html). Страница —
+     адрес ссылок плашки лицензии в приложении (LICENSE_URL в lib.rs, разделы
+     #pricing и #terms): цены и условия меняются здесь, без новой версии
+     программы. Модель — лицензия по коммерческому использованию, без
+     ограничений в программе (Maquetta/docs/product.md, «Монетизация»). */
+  :root {
+    color-scheme: dark;
+    --bg: #121314;
+    --surface-raised: rgba(255, 255, 255, 0.04);
+    --border: rgba(255, 255, 255, 0.08);
+    --text: #f7f8f8;
+    --text-secondary: #b4b9c2;
+    --text-muted: #8a8f98;
+    --accent: #efc580;
+    --accent-hover: #fbd69c;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+  }
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 48px 16px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 40px;
+    color: inherit;
+    text-decoration: none;
+  }
+  .brand img { width: 48px; height: 48px; }
+  .brand span { font-size: 22px; font-weight: 600; letter-spacing: -0.01em; }
+  h1 {
+    margin: 0;
+    font-size: clamp(30px, 6vw, 48px);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+  .lead {
+    max-width: 32em;
+    margin: 16px 0 0;
+    font-size: clamp(16px, 3vw, 19px);
+    color: var(--text-secondary);
+    text-wrap: balance;
+  }
+  .ways {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    width: 100%;
+    max-width: 960px;
+    margin: 48px 0 0;
+    padding: 0;
+    list-style: none;
+    text-align: left;
+  }
+  .ways li {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 20px;
+    background: var(--surface-raised);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+  }
+  /* Бесплатное — рамкой акцента: это вариант по умолчанию. */
+  .ways li.free { border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
+  .note {
+    max-width: 40em;
+    margin: 24px 0 0;
+    color: var(--text-secondary);
+    font-size: 15px;
+  }
+  .note + .note { margin-top: 12px; }
+  h2.section {
+    margin: 48px 0 0;
+    font-size: 20px;
+    font-weight: 600;
+  }
+  .ways h2 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 600;
+  }
+  .ways p { margin: 0; color: var(--text-secondary); font-size: 15px; flex: 1; }
+  .soon {
+    align-self: flex-start;
+    margin-top: 10px;
+    padding: 2px 10px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  @media (max-width: 720px) {
+    .ways { grid-template-columns: 1fr; }
+  }
+  .back {
+    margin: 40px 0 0;
+    font-size: 14px;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { color: var(--accent-hover); }
+  footer {
+    padding: 16px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  footer button {
+    font: inherit;
+    color: var(--text-muted);
+    background: none;
+    border: none;
+    padding: 4px 6px;
+    cursor: pointer;
+  }
+  footer button[aria-pressed="true"] { color: var(--accent); }
+  footer button:hover { color: var(--accent-hover); }
+  [lang="ru"] .en, [lang="en"] .ru { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <a class="brand" href="../">
+    <img src="../icon.png" alt="" width="48" height="48">
+    <span>Maquetta</span>
+  </a>
+  <h1>
+    <span class="en">License</span>
+    <span class="ru">Лицензия</span>
+  </h1>
+  <p class="lead">
+    <span class="en">Free for personal use and learning, with every feature. If Maquetta
+      helps you earn money, you need a license. No locks and no tracking — it works
+      on trust.</span>
+    <span class="ru">Бесплатно для себя и для учёбы, со всеми функциями. Если Maquetta
+      помогает вам зарабатывать, нужна лицензия. Без замков и слежки — на честности.</span>
+  </p>
+  <ul class="ways" id="pricing">
+    <li class="free">
+      <h2><span class="en">For yourself</span><span class="ru">Для себя</span></h2>
+      <p>
+        <span class="en">Personal projects, learning, a portfolio, a blog or channel — even
+          a monetized one. Schools and courses, paid ones too.</span>
+        <span class="ru">Свои проекты, учёба, портфолио, блог или канал — даже с
+          монетизацией. Школы и курсы, платные тоже.</span>
+      </p>
+      <span class="soon"><span class="en">Free</span><span class="ru">Бесплатно</span></span>
+    </li>
+    <li>
+      <h2><span class="en">Personal commercial</span><span class="ru">Личная коммерческая</span></h2>
+      <p>
+        <span class="en">You work with Maquetta for money: client work, a job, selling what
+          you make in it. One-time purchase, updates for life.</span>
+        <span class="ru">Вы работаете с Maquetta за деньги: заказы, работа по найму,
+          продажа сделанного в ней. Разовая покупка, обновления навсегда.</span>
+      </p>
+      <span class="soon"><span class="en">With version 1.0</span><span class="ru">С версии 1.0</span></span>
+    </li>
+    <li>
+      <h2><span class="en">Organization</span><span class="ru">Организация</span></h2>
+      <p>
+        <span class="en">A seat for each person who uses Maquetta for the company. People
+          who only view boards need no seat.</span>
+        <span class="ru">Место на каждого, кто пользуется Maquetta для компании. Тем, кто
+          только смотрит доски, место не нужно.</span>
+      </p>
+      <span class="soon"><span class="en">With version 1.0</span><span class="ru">С версии 1.0</span></span>
+    </li>
+  </ul>
+  <p class="note">
+    <span class="en"><strong>Open beta:</strong> free for everyone, paid work included, until
+      version 1.0 and 30 days after.</span>
+    <span class="ru"><strong>Открытая бета:</strong> бесплатно всем, в том числе для работы, до
+      версии 1.0 и 30 дней после.</span>
+  </p>
+  <p class="note">
+    <span class="en"><strong>Trying it on real work?</strong> 30 days, no key needed. For a
+      company the 30 days count once, for any number of its people.</span>
+    <span class="ru"><strong>Пробуете на настоящей работе?</strong> 30 дней, ключ не нужен. Для
+      компании 30 дней считаются один раз, на сколько угодно её людей.</span>
+  </p>
+  <h2 class="section" id="terms"><span class="en">Terms of use</span><span class="ru">Условия использования</span></h2>
+  <p class="note">
+    <span class="en">The full text is published with the first public build and shown by its
+      installer.</span>
+    <span class="ru">Полный текст публикуется с первой публичной сборкой и показывается её
+      установщиком.</span>
+  </p>
+  <p class="note">
+    <span class="en">Want to help? Feedback from the beta, telling colleagues and bug reports
+      matter more than anything.</span>
+    <span class="ru">Хотите помочь? Отзывы с беты, рассказ коллегам и сообщения об ошибках
+      значат больше всего.</span>
+  </p>
+  <p class="back"><a href="../"><span class="en">← Back to Maquetta</span><span class="ru">← На главную</span></a></p>
+</main>
+<footer>
+  <button type="button" data-lang="en">English</button> ·
+  <button type="button" data-lang="ru">Русский</button>
+</footer>
+<script>
+  // Язык — как на главной: выбор из подвала (общий localStorage), иначе язык
+  // браузера. Без JS страница — на английском.
+  (function () {
+    var root = document.documentElement;
+    var buttons = document.querySelectorAll("footer button[data-lang]");
+    function apply(lang) {
+      root.lang = lang;
+      buttons.forEach(function (b) {
+        b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
+      });
+    }
+    var saved = null;
+    try { saved = localStorage.getItem("lang"); } catch (e) {}
+    apply(saved || (/^ru\b/i.test(navigator.language || "") ? "ru" : "en"));
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () {
+        apply(b.dataset.lang);
+        try { localStorage.setItem("lang", b.dataset.lang); } catch (e) {}
+      });
+    });
+  })();
+</script>
+</body>
+</html>
