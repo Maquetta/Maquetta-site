@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#303238"/></pattern>
+    <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#28313c"/><stop offset="1" stop-color="#1b2128"/>
+    </linearGradient>
+    <g id="clip">
+      <rect width="404" height="272" rx="12" fill="#14171b" stroke="#42464f"/>
+      <rect x="12" y="38" width="380" height="222" rx="7" fill="url(#sky)"/>
+      <path d="M12 229h380" stroke="#59616b"/>
+      <path d="M12 248h380" stroke="#353d47"/>
+    </g>
+  </defs>
+  <rect width="960" height="540" fill="#17191d"/>
+  <rect y="48" width="960" height="492" fill="url(#grid)"/>
+  <path d="M0 48h960" stroke="#33353b"/>
+  <g fill="#58606a"><circle cx="25" cy="24" r="4"/><circle cx="41" cy="24" r="4"/><circle cx="57" cy="24" r="4"/></g>
+  <path d="M440 24h80" stroke="#383c43" stroke-width="8" stroke-linecap="round"/>
+  <use href="#clip" x="56" y="93"/>
+  <use href="#clip" x="500" y="93"/>
+  <g font-family="Consolas, monospace" font-size="17" fill="#c4c9d1">
+    <text x="76" y="119">01</text><text x="520" y="119">02</text>
+    <text x="322" y="119" fill="#efc580">00:02:14</text>
+    <text x="766" y="119" fill="#8dd6c2">00:01:20</text>
+  </g>
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M96 309Q238 143 414 316" stroke="#efc580"/>
+    <path d="M542 313Q678 190 858 321" stroke="#8dd6c2"/>
+    <path d="M321 306q23 12 50 7m-8-6 8 6-9 7" stroke="#efc580"/>
+  </g>
+  <g fill="#efc580">
+    <circle cx="100" cy="305" r="5"/><circle cx="147" cy="265" r="5"/><circle cx="193" cy="240" r="5"/>
+    <circle cx="240" cy="226" r="5"/><circle cx="285" cy="231" r="5"/><circle cx="325" cy="248" r="5"/><circle cx="386" cy="291" r="5"/>
+  </g>
+  <g fill="#8dd6c2">
+    <circle cx="545" cy="310" r="5"/><circle cx="589" cy="277" r="5"/><circle cx="642" cy="254" r="5"/>
+    <circle cx="697" cy="249" r="5"/><circle cx="753" cy="258" r="5"/><circle cx="799" cy="280" r="5"/><circle cx="836" cy="304" r="5"/>
+  </g>
+  <circle cx="414" cy="314" r="11" fill="#20262e" stroke="#efc580" stroke-width="3"/>
+  <circle cx="857" cy="317" r="11" fill="#20262e" stroke="#8dd6c2" stroke-width="3"/>
+  <rect x="56" y="398" width="848" height="88" rx="12" fill="#14171b" stroke="#42464f"/>
+  <g stroke="#363b44" stroke-width="2">
+    <path d="M117 412v6m40-6v6m40-6v6m40-6v6m40-6v6m40-6v6m40-6v6m40-6v6m40-6v6m40-6v6m40-6v6m40-6v6m40-6v6m40-6v6m40-6v6m40-6v6m40-6v6m40-6v6m40-6v6"/>
+  </g>
+  <rect x="115" y="427" width="712" height="13" rx="4" fill="#35313a"/>
+  <rect x="166" y="450" width="693" height="13" rx="4" fill="#28383a"/>
+  <rect x="344" y="427" width="307" height="13" rx="4" fill="#846b4c"/>
+  <rect x="344" y="450" width="307" height="13" rx="4" fill="#457366"/>
+  <path d="M529 414v56" stroke="#e7e5e0" stroke-width="3"/>
+  <circle cx="529" cy="414" r="4" fill="#e7e5e0"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#303238"/></pattern>
+  </defs>
+  <rect width="960" height="540" fill="#17191d"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+  <rect x="64" y="104" width="832" height="316" rx="20" fill="#14171b" stroke="#42464f"/>
+  <path d="M196 132v254m80-254v254m80-254v254m80-254v254m80-254v254m80-254v254m80-254v254m80-254v254m80-254v254" stroke="#2c3037" stroke-width="2"/>
+  <rect x="328" y="183" width="462" height="57" rx="9" fill="#594630"/>
+  <rect x="184" y="292" width="662" height="57" rx="9" fill="#26433e"/>
+  <path d="M348 212h418M206 321h616" stroke="#c4c9d1" stroke-opacity=".35" stroke-width="2" stroke-dasharray="2 20"/>
+  <path d="M516 136v238" stroke="#e7e5e0" stroke-width="4"/>
+  <path d="M506 125h20l-10 12z" fill="#e7e5e0"/>
+  <g font-family="Consolas, monospace" font-size="28" fill="#c4c9d1">
+    <text x="99" y="222">01</text><text x="99" y="331">02</text>
+  </g>
+  <rect x="482" y="185" width="68" height="53" rx="10" fill="#efc580"/>
+  <rect x="482" y="294" width="68" height="53" rx="10" fill="#8dd6c2"/>
+  <g font-family="Consolas, monospace" font-size="27" font-weight="bold" text-anchor="middle" fill="#15181b">
+    <text x="516" y="221">18</text><text x="516" y="330">31</text>
+  </g>
+  <path d="M359 457h244" stroke="#353b44" stroke-width="9" stroke-linecap="round"/>
+</svg>
